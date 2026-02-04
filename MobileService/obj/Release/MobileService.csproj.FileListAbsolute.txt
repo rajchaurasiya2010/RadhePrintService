@@ -1,0 +1,338 @@
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\MobileService.dll.config
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\MobileService.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\MobileService.XmlSerializers.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\MobileService.pdb
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\csc.exe
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\csc.exe.config
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\csc.rsp
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\csi.exe
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\csi.exe.config
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\csi.rsp
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.AppContext.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Collections.Immutable.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Console.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.IO.Compression.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.IO.FileSystem.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.IO.Pipes.AccessControl.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.IO.Pipes.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Reflection.Metadata.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Security.AccessControl.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Security.Claims.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Security.Principal.Windows.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.ValueTuple.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Xml.XmlDocument.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Xml.XPath.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\vbc.exe
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\vbc.exe.config
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\vbc.rsp
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\VBCSCompiler.exe
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\roslyn\VBCSCompiler.exe.config
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\Antlr3.Runtime.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\Microsoft.Web.Infrastructure.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\Newtonsoft.Json.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Net.Http.Formatting.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.Helpers.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.Http.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.Http.WebHost.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.Mvc.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.Optimization.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.Razor.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.WebPages.Deployment.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.WebPages.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.WebPages.Razor.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\WebGrease.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\Newtonsoft.Json.xml
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Net.Http.Formatting.xml
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.Helpers.xml
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.Http.xml
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.Http.WebHost.xml
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.Mvc.xml
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.Optimization.xml
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.Razor.xml
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.WebPages.xml
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.WebPages.Deployment.xml
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\System.Web.WebPages.Razor.xml
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\Antlr3.Runtime.pdb
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Raj\SAP WebApi\MobileService\MobileService\obj\Release\MobileService.csproj.CoreCompileInputs.cache
+E:\Raj\SAP WebApi\MobileService\MobileService\obj\Release\MobileService.csproj.CopyComplete
+E:\Raj\SAP WebApi\MobileService\MobileService\obj\Release\MobileService.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\obj\Release\MobileService.pdb
+E:\Raj\SAP WebApi\MobileService\MobileService\obj\Release\MobileService.XmlSerializers.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\obj\Release\MobileService.csprojAssemblyReference.cache
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\QRCoder.dll
+E:\Raj\SAP WebApi\MobileService\MobileService\bin\QRCoder.pdb
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\MobileService.dll.config
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\MobileService.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\MobileService.pdb
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\csc.exe
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\csc.exe.config
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\csc.rsp
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\csi.exe
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\csi.exe.config
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\csi.rsp
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\Microsoft.Managed.Core.targets
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.AppContext.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Collections.Immutable.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Console.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.IO.Compression.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.IO.FileSystem.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.IO.Pipes.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Reflection.Metadata.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Security.AccessControl.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Security.Claims.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Security.Principal.Windows.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.ValueTuple.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Xml.XmlDocument.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Xml.XPath.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\vbc.exe
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\vbc.exe.config
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\vbc.rsp
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\VBCSCompiler.exe
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\roslyn\VBCSCompiler.exe.config
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\Antlr3.Runtime.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\Microsoft.Web.Infrastructure.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\Newtonsoft.Json.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Net.Http.Formatting.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.Helpers.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.Http.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.Http.WebHost.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.Mvc.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.Optimization.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.Razor.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.WebPages.Deployment.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.WebPages.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.WebPages.Razor.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\WebGrease.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\Newtonsoft.Json.xml
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Net.Http.Formatting.xml
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.Helpers.xml
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.Http.xml
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.Http.WebHost.xml
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.Mvc.xml
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.Optimization.xml
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.Razor.xml
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.WebPages.xml
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.WebPages.Deployment.xml
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\System.Web.WebPages.Razor.xml
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\Antlr3.Runtime.pdb
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\obj\Release\MobileService.csprojAssemblyReference.cache
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\obj\Release\MobileService.csproj.CoreCompileInputs.cache
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\obj\Release\MobileService.csproj.CopyComplete
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\obj\Release\MobileService.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\obj\Release\MobileService.pdb
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.CrystalReports.Engine.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportSource.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.Shared.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\MyData\IDA_WEB\IDAService\MobileService\MobileService\bin\stdole.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\MobileService.dll.config
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\MobileService.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\MobileService.pdb
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\csc.exe
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\csc.exe.config
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\csc.rsp
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\csi.exe
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\csi.exe.config
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\csi.rsp
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\Microsoft.Managed.Core.targets
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.AppContext.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Collections.Immutable.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Console.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.IO.Compression.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.IO.FileSystem.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.IO.Pipes.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Reflection.Metadata.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Security.AccessControl.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Security.Claims.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Security.Principal.Windows.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.ValueTuple.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Xml.XmlDocument.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Xml.XPath.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\vbc.exe
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\vbc.exe.config
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\vbc.rsp
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\VBCSCompiler.exe
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\roslyn\VBCSCompiler.exe.config
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\Antlr3.Runtime.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\CrystalDecisions.CrystalReports.Engine.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\CrystalDecisions.ReportSource.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\CrystalDecisions.Shared.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\Microsoft.Web.Infrastructure.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\Newtonsoft.Json.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Net.Http.Formatting.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.Helpers.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.Http.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.Http.WebHost.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.Mvc.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.Optimization.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.Razor.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.WebPages.Deployment.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.WebPages.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.WebPages.Razor.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\WebGrease.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\Newtonsoft.Json.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Net.Http.Formatting.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.Helpers.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.Http.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.Http.WebHost.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.Mvc.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.Optimization.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.Razor.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.WebPages.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.WebPages.Deployment.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\System.Web.WebPages.Razor.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\Antlr3.Runtime.pdb
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\obj\Release\MobileService.csproj.CoreCompileInputs.cache
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\obj\Release\MobileService.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\obj\Release\MobileService.pdb
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\log4net.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\log4net.xml
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\cs\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\da\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\de\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\en\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\es\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\fi\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\fr\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\hu\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\it\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\ja\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\ko\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\nb-NO\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\nl\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\pl\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\pt\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\ru\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\sk\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\sv\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\th\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\tr\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\zh-CHS\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\zh-CHT\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\cs\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\da\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\de\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\en\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\es\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\fi\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\fr\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\hu\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\it\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\ja\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\ko\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\nb-NO\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\nl\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\pl\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\pt\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\ru\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\sk\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\sv\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\th\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\tr\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\zh-CHS\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\zh-CHT\CrystalDecisions.ReportSource.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\cs\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\da\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\de\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\en\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\es\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\fi\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\fr\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\hu\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\it\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\ja\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\ko\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\nb-NO\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\nl\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\pl\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\pt\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\ru\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\sk\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\sv\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\th\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\tr\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\zh-CHS\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\bin\zh-CHT\CrystalDecisions.Shared.resources.dll
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\obj\Release\MobileService.csproj.AssemblyReference.cache
+D:\MyData\Projects\Radhe\RadhePrintService\MobileService\obj\Release\MobileSe.5EBC3945.Up2Date
